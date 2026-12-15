@@ -33,7 +33,7 @@ Official Additional Information for the Champion of Champions Tour 2027 Europe S
 | Series 3 | Thu 18 Mar 2027 | Mar 2027 | 17 – 25 Apr 2027 |
 | Series 4 | Thu 8 Apr 2027 | Apr 2027 | 8 – 16 May 2027 |
 | Series 5 | Thu 29 Apr 2027 | Apr 2027 | 29 May – 6 Jun 2027 |
-| Series 6 | Thu 13 May 2027 | May 2027 | 12 – 20 Jun 2027 |
+| Series 6 | Thu 13 May 2027 | May 2027 | 8 – 16 Jun 2027 |
 | Series 7 | Mon 7 Jun 2027 | Jun 2027 | 3 – 11 Jul 2027 |
 | Series 8 | Thu 24 Jun 2027 | Jun 2027 | 24 Jul – 1 Aug 2027 |
 | Series 9 | Mon 2 Aug 2027 | Aug 2027 | 28 Aug – 5 Sep 2027 |
